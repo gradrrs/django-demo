@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Вход - Канцтовары</title>
+</head>
+<body>
+    <h1>Вход в систему</h1>
+    
+    <form method="post">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button type="submit">Войти</button>
+    </form>
+    
+    <hr>
+    
+    <h3>Или войдите как гость:</h3>
+    <a href="{% url 'guest_products' %}">Просмотреть товары без входа</a>
+</body>
+</html>

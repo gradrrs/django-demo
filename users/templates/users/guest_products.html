@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Товары для гостя</title>
+</head>
+<body>
+    <h1>Товары (гостевой доступ)</h1>
+    
+    {% for product in products %}
+        <p>{{ product.sku }} - {{ product.name }} - {{ product.price }} руб.</p>
+    {% endfor %}
+    
+    <a href="{% url 'login' %}">Войти в систему</a>
+</body>
+</html>
